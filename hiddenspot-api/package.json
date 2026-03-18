@@ -1,0 +1,20 @@
+{
+	"name": "hiddenspot-api",
+	"version": "0.1.0",
+	"description": "HiddenSpot API — Cloudflare Workers backend with D1 database and R2 photo storage.",
+	"author": "Dharun Manivel <mdharun96@gmail.com> (https://dha.run)",
+	"private": true,
+	"scripts": {
+		"dev": "wrangler d1 migrations apply hiddenspot-db --local && wrangler dev",
+		"build": "tsc --noEmit",
+		"check": "tsc --noEmit && wrangler deploy --dry-run",
+		"deploy": "wrangler d1 migrations apply hiddenspot-db --remote && wrangler deploy",
+		"db:migrate:local": "wrangler d1 migrations apply hiddenspot-db --local",
+		"db:migrate:remote": "wrangler d1 migrations apply hiddenspot-db --remote",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"typescript": "5.9.3",
+		"wrangler": "4.56.0"
+	}
+}

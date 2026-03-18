@@ -1,0 +1,13 @@
+# Copy this file to .dev.vars and fill in real values
+# These are used by `wrangler dev` for local development
+
+# Optional: Google OAuth client ID for Google SSO authentication
+GOOGLE_CLIENT_ID=your-google-client-id-here
+
+# Optional: Google Maps API key for Places search (backend)
+# If not set, the API falls back to Nominatim (OpenStreetMap)
+GOOGLE_MAPS_KEY=your-google-maps-api-key-here
+
+# Optional: Secret key for admin API access without Google login
+# Use a strong random string (e.g. openssl rand -hex 32)
+ADMIN_SECRET=your-admin-secret-here

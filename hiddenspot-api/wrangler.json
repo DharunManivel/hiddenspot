@@ -1,0 +1,22 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "hiddenspot-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "hiddenspot-db",
+			"database_id": "1994b1bb-757e-4a5a-b563-775ace3abb14"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "PHOTOS",
+			"bucket_name": "hiddenspot-photos"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}

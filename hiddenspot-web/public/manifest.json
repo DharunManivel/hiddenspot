@@ -1,0 +1,22 @@
+{
+  "name": "HiddenSpot",
+  "short_name": "HiddenSpot",
+  "description": "Discover hidden local food spots near you",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f6",
+  "theme_color": "#f4a462",
+  "icons": [
+    {
+      "src": "/marker-pin.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Wrangler local state
+.wrangler/
+
+# Environment files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+*.orig
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local files
+*.local
+
+# UX reference material (not source code)
+stitch_midnight_market_prd/
+
+# Legacy scattered docs (consolidated into docs/)
+/api-spec.md
+/api-spec (1).md
+/architecture.md
+/architecture (1).md
+/contributing.md
+/data-model.md
+/data-model (1).md
+/product.md
+/product-1.md
+/ui-ux.md
+/ADMIN-README.md
+*.zip
+docs/admin-guide.md
